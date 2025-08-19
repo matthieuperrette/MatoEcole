@@ -1,0 +1,42 @@
+/*<link href="style.css" rel='stylesheet' type='text/css'>*/
+/*Style de l'affichage générale*/
+body {
+  font-size: 20px;
+  text-align: center;
+}
+
+/*Style de h1*/
+h1 {
+  font-size: 50px;
+  text-align: center;
+}
+
+/*Style de h2*/
+h2 {
+  font-size: 30px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/*Style gras*/
+.gras{
+  font-weight: bold;
+}
+
+/*Le style rouge du Mato de Mato-école*/
+.mato {
+  color: FireBrick;
+}
+
+/*Style du menu*/
+.menu{
+  text-align: center;
+  font-size: 20px
+}
+
+/*permet de mettre le texte en bas de la page*/
+.bas{
+  position: absolute;
+  bottom: 0;
+  font-size: 15px
+}

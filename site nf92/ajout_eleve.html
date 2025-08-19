@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><!--pour les cas d'homonymes aller voir valider_eleve.php-->
+  <head>
+    <link href="style.css" rel='stylesheet' type='text/css'>
+    <meta charset="utf-8">
+  </head>
+  <body>
+    <h1> Ajout d'un <span class="mato">élève</span> </h1><br> <!--class mato=couleur rouge-->
+    <!--formulare pour obtenir les infos d'un élève-->
+    <form method="POST" action="valider_eleve.php">
+      <label for="nom">Nom:</label>
+      <INPUT type="text" Name="name" id="nom"><br>
+      <label for="nom">Prenom:</label>
+      <INPUT type="text" Name="prenom" id="prenom"><br>
+      <label for="datenaissance">Date de naissance:</label>
+      <INPUT type="date" Name="datenaissance" id="datenaissance" min="1900-01-01"><br>
+      <br><INPUT type="Submit" Name="Envoyer"><br>
+      <INPUT type="Reset" Name="Réinitialiser"><br>
+    </form>
+  </body>
+</html>

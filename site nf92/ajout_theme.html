@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <link href="style.css" rel='stylesheet' type='text/css'>
+    <meta charset="utf-8">
+  </head>
+  <body>
+    <h1> Ajout d'un <span class="mato">thème</span> </h1><br> <!--class mato=couleur rouge-->
+      <table border="0"align="center">
+        <TR>
+          <TD align="center">
+            <form method="POST" action="ajouter_theme.php"> <!--formulaire donnant les infos du thème-->
+              <label for="nom">Nom:</label>
+              <INPUT type="text" Name="nom" id="nom"><br>
+              <label for="decriptif">descriptif:</label><br>
+              <textarea id="descriptif" name="descriptif" rows="5" cols="27"></textarea><br>
+              <br><INPUT type="Submit" Name="Envoyer"><br>
+              <INPUT type="Reset" Name="Réinitialiser"><br>
+            </form>
+          </TD>
+        </TR>
+      </table>
+    </body>
+</html>
